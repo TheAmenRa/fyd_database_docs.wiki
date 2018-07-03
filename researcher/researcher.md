@@ -22,7 +22,7 @@
 
 7. **how_have_you_found_fyd:** risposta alla domanda "come hai trovato fyd/dockto"
     1. **Tipo:** String
-    2. **Validazione:** deve corrispondere ad una chiave di [link](../translation_files/researchers/how_have_you_found_fyd.js)
+    2. **Validazione:** deve corrispondere ad una chiave di [link](./translation_files/researchers/how_have_you_found_fyd.js)
 
 8. **description_ita:** termini che descrivono gli ambiti di competenza del ricercatore e quelli in cui vorrebbe trovare lavoro (ad es. analisi dati, caratterizzazione di materiali, metallurgia, analisi di laboratorio, analisi statistica, logistica, big data, information retrival, risorse umane, psicologia clinica, pattern recognition....) - in italiano
     1. **Tipo:** String
@@ -46,7 +46,7 @@
 
 14. **research_area:** area di ricerca
     1. **Tipo:** String
-    2. **Validazione:** deve corrispondere ad una chiave di [link](../translation_files/disciplines.js)
+    2. **Validazione:** deve corrispondere ad una chiave di [link](./translation_files/disciplines.js)
 
 15. **interested_in_staff_position\*:** indica se il ricercatore è interessato ad assunzioni
     1. **Tipo:** Boolean
