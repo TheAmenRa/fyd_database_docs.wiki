@@ -33,4 +33,4 @@ Il modello *Mobility* definisce lo schema che raccoglie tutte le informazioni ut
     2. **Validazione:** deve corrispondere ad una chiave di [link](../translation_files/researchers/business_trip_max_durations.js)
 
 9. **languages**: lista delle lingue conosciute dal ricercatore
-    1. **Tipo:** [[language](./language.md)]
+    1. **Tipo:** [[language](./language)]

@@ -73,25 +73,25 @@
     1. **Tipo:** Boolean
 
 23. **mobility:** informazioni utili che descrivono l'attitudine alla mobilità
-    1. **Tipo:** [mobility](./mobility.md)
+    1. **Tipo:** [mobility](./mobility)
 
 24. **pills:** pillole
-    1. **Tipo:** [pills](./pills.md)
+    1. **Tipo:** [pills](./pills)
 
 25. **work_experience:** informazioni che riguardanti l'esperinza lavorativa
-    1. **Tipo:** [work_experience](./work_experience.md)
+    1. **Tipo:** [work_experience](./work_experience)
 
 26. **research_experience_and_education:** informazioni riguardandi l'esperienza di ricerca e il percorso accademico
-    1. **Tipo:** [research_experience_and_education](./research_experience_and_education.md)
+    1. **Tipo:** [research_experience_and_education](./research_experience_and_education)
 
 27. **website_features:** informazioni per la gestione degli utenti
-    1. **Tipo:** [website_user_related_features](../shared/website_user_related_features.md)
+    1. **Tipo:** [website_user_related_features](../shared/website_user_related_features)
 
 28. **associated_files:** file associati
-    1. **Tipo:** [researcher_associated_files](./researcher_associated_files.md)
+    1. **Tipo:** [researcher_associated_files](./researcher_associated_files)
 
 29. **personal_settings:** impostazioni personali
-    1. **Tipo:** [personal_settings](../shared/personal_settings.md)
+    1. **Tipo:** [personal_settings](../shared/personal_settings)
 
 #### Un ricercatore è attivabile solo se:
 ```javascript
