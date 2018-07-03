@@ -85,13 +85,13 @@
     1. **Tipo:** [research_experience_and_education](./research_experience_and_education)
 
 27. **website_features:** informazioni per la gestione degli utenti
-    1. **Tipo:** [website_user_related_features](../shared/website_user_related_features)
+    1. **Tipo:** [website_user_related_features](./shared/website_user_related_features)
 
 28. **associated_files:** file associati
     1. **Tipo:** [researcher_associated_files](./researcher_associated_files)
 
 29. **personal_settings:** impostazioni personali
-    1. **Tipo:** [personal_settings](../shared/personal_settings)
+    1. **Tipo:** [personal_settings](./shared/personal_settings)
 
 #### Un ricercatore è attivabile solo se:
 ```javascript
