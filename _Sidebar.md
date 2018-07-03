@@ -1,4 +1,4 @@
-1. [Researcher](./researcher.md)
+1. [Researcher](.researcher.md)
     1. [Researcher](./researcher.md)
     1. [Language](./language.md)
     1. [Mobility](./mobility.md)
