@@ -38,6 +38,13 @@
     1. [Personal Settings](personal_settings)
     1. [Place](place)
     1. [Website User Related Features](website_user_related_features)
+    1. [Activity](activity)
+    1. [Generic Associated File](generic_associated_file)
+    1. [Ical Event](ical_event)
+    1. [Likely Applicant](likely_applicant)
+    1. [Mail For Sharing](mail_for_sharing)
+    1. [Order Application](order_application)
+    1. [Order User](order_user)
 1. Other
     1. [External Platform](external_platform)
     1. [New Profiles Queue](new_profiles_queue)
