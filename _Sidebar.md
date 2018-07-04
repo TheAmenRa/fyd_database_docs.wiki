@@ -1,4 +1,11 @@
 ###### Index
+1. [Ad Sharing](ad_sharing)
+    1. [Ad Sharing](ad_sharing)
+    1. [Associated Files](ad_sharing_associated_files)
+    1. [Company Feedback](ad_sharing_company_feedback)
+    1. [Info for Ads](ad_sharing_info_for_ads)
+    1. [Recap](ad_sharing_recap)
+    1. [Company Request](ad_sharing_request)
 1. [Researcher](researcher)
     1. [Researcher](researcher)
     1. [Language](language)
