@@ -3,7 +3,7 @@
 Il modello *Mobility* definisce lo schema che raccoglie tutte le informazioni utili per descrivere l'attitudine alla mobilità di un ricercatore e contiene inoltre il suo indirizzo e le informazioni sulle lingue da esso conosciute.
 
 1. **address**: indirizzo di residenza
-    1. **Tipo:** [place](./shared/place)
+    1. **Tipo:** [place](./place)
 
 2. **home_country**: paese di origine
     1. **Tipo:** String
