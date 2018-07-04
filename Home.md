@@ -9,3 +9,8 @@
     1. [Associated Files](researcher_associated_files)
     1. [Confirmation Hash](researcher_confirmation_hash)
     1. [Work Experience](work_experience)
+1. [Company](company)
+1. Shared
+    1. [Personal Settings](personal_settings)
+    1. [Place](place)
+    1. [Website User Related Features](website_user_related_features)
