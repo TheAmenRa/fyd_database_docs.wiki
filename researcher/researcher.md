@@ -1,4 +1,4 @@
-### Researcher
+# Researcher
 
 1. **exposed_username\*:** username generato automaticamente e visibili dalle aziende
     1. **Tipo:** String

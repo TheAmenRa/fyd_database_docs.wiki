@@ -1,4 +1,4 @@
-### Website User Related Features
+# Website User Related Features
 
 1. **last_visit**: data dell'ultima volta che l'utente ha effettuato l'accesso al sistema
     1. **Tipo:** Date

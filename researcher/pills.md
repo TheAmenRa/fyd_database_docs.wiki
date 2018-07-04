@@ -1,4 +1,4 @@
-### Pills
+# Pills
 
 Il modello **Pills** rappresenta lo schema in cui vengono salvate le informazioni relative al questionario "Pillole". Ogni risposta è accompagnata da un livello di interesse espresso mediante un numero comrpeso tra 0 e 5.
 

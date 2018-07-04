@@ -1,4 +1,4 @@
-### Mobility
+# Mobility
 
 Il modello *Mobility* definisce lo schema che raccoglie tutte le informazioni utili per descrivere l'attitudine alla mobilità di un ricercatore e contiene inoltre il suo indirizzo e le informazioni sulle lingue da esso conosciute.
 

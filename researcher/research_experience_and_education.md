@@ -1,4 +1,4 @@
-### Research Experience And Education
+# Research Experience And Education
 
 Il modello ***Research experience and education*** rappresenta lo schema in cui vengono memorizzate le informazioni riguardanti l'esperienza di ricerca e il percorso accademico dei ricercatori.
 

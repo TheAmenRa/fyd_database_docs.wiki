@@ -1,4 +1,4 @@
-# Welcome to the fyd_database_docs wiki!
+# Welcome to the FYD Docs!
 
 1. [Researcher](researcher)
     1. [Researcher](researcher)
@@ -14,3 +14,11 @@
     1. [Personal Settings](personal_settings)
     1. [Place](place)
     1. [Website User Related Features](website_user_related_features)
+1. Other
+    1. [External Platform](external_platform)
+    1. [New Profiles Queue](new_profiles_queue)
+    1. [Notification](notification)
+    1. [Recruitment Contact](recruitment_contact)
+    1. [Todo](todo)
+    1. [Unregistered Researcher](unregistered_researcher)
+    1. [User](user)

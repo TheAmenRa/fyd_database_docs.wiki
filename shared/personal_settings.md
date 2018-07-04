@@ -1,4 +1,4 @@
-### Personal Settings
+# Personal Settings
 
 1. **language\*:**: lingua in cui deve essere mostrata l'interfaccia e lingua in cui l'utente si aspetta di ricevere le email automatiche
     1. **Tipo:** String

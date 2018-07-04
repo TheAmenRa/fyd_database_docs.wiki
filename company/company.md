@@ -1,6 +1,4 @@
-### Company
-
-## CompanySchema
+# Company
 
 1. **legal_name\*:** nome legale
     1. **Tipo:** String

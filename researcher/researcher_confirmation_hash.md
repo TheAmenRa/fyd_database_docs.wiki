@@ -1,4 +1,4 @@
-### Researcher Confirmation Hash
+# Researcher Confirmation Hash
 
 1. **researcher_id\*:**
     1. **Tipo:** String
