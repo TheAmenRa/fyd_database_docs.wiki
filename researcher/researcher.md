@@ -5,7 +5,7 @@
 
 2. **password\*:** password
     1. **Tipo:** String
-    1. **Validazione:** deve avere più di 2 caratteri e meno di 2000, non può contenere lo username, il nome o il cognome
+    1. **Validazione:** deve avere più di 4 caratteri e meno di 200, non può contenere lo username, il nome o il cognome
 
 3. **first_name\*:** nome
     1. **Tipo:** String
