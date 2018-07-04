@@ -15,7 +15,7 @@
 
 5. **research_area\*:** area di ricerca
     1. **Tipo:** String
-    1. **Validazione:** deve corrispondere ad una chiave di [link](./disciplines.js)
+    1. **Validazione:** deve corrispondere ad una chiave di [link](./translation_files/disciplines.js)
 
 6. **note:** note
     1. **Tipo:** String
