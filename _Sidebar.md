@@ -16,6 +16,10 @@
     1. [Confirmation Hash](researcher_confirmation_hash)
     1. [Work Experience](work_experience)
 1. [Company](company)
+    1. [Bookmarked Researcher](bookmarked_researcher)
+    1. [Confirmation Hash](company_confirmation_hash)
+    1. [Company](company)
+    1. [Contact Person](contact_person)
 1. Shared
     1. [Personal Settings](personal_settings)
     1. [Place](place)
