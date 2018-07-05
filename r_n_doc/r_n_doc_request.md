@@ -1,6 +1,6 @@
 # R_N Doc Request
 
-1. **company_needs\*:**: _"Tra le seguenti aree tematiche, indicateci la più vicina alla vostra esigenza."_
+1. **company_needs\*:** _"Tra le seguenti aree tematiche, indicateci la più vicina alla vostra esigenza."_
     1. **Tipo:** [String]
     1. **Validazione:** deve contenere almeno un elemento, ogni elemento deve corrispondere ad una chiave di [link](./translation_files/doc_desk/company_needs.js)
 

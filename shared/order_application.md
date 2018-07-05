@@ -30,27 +30,27 @@
     1. **Tipo:** String
     2. **Validazione:** deve avere più di 300 caratteri e meno di 1000
 
-7. **related_experiences**: esperienze correlate pregresse
+7. **related_experiences:** esperienze correlate pregresse
     1. **Tipo:** String
     2. **Validazione:** deve avere più di 300 caratteri e meno di 1000, obbligatorio se **order_type** è diverso da _"ad_sharing"_
 
-8. **job_matching_additional_info**: informazioni addizionali nel caso in cui la commessa a cui la candidatura fa riferimento è di tipo [job_matching](./job_matching)
+8. **job_matching_additional_info:** informazioni addizionali nel caso in cui la commessa a cui la candidatura fa riferimento è di tipo [job_matching](./job_matching)
     1. **Tipo:** [job_matching_additional_info](./job_matching_additional_info)
     2. **Validazione:** obbligatorio se (**order_type** === 'job_matching'), non deve comparire altrimenti
 
-9. **doc_desk_additional_info**: informazioni addizionali nel caso in cui la commessa a cui la candidatura fa riferimento è di tipo [doc_desk](./doc_desk)
+9. **doc_desk_additional_info:** informazioni addizionali nel caso in cui la commessa a cui la candidatura fa riferimento è di tipo [doc_desk](./doc_desk)
     1. **Tipo:** [doc_desk_additional_info](./doc_desk_additional_info)
     2. **Validazione:** obbligatorio se (**order_type** === 'doc_desk'), non deve comparire altrimenti
 
-10. **r_n_doc_additional_info**: informazioni addizionali nel caso in cui la commessa a cui la candidatura fa riferimento è di tipo [r_n_doc](./r_n_doc)
+10. **r_n_doc_additional_info:** informazioni addizionali nel caso in cui la commessa a cui la candidatura fa riferimento è di tipo [r_n_doc](./r_n_doc)
     1. **Tipo:** [r_n_doc_additional_info](./r_n_doc_additional_info)
     2. **Validazione:** obbligatorio se (**order_type** === 'r_n_doc'), non deve comparire altrimenti
 
-11. **doc_desk_api_additional_info**: informazioni addizionali nel caso in cui la commessa a cui la candidatura fa riferimento è di tipo [doc_desk_api](./doc_desk_api)
+11. **doc_desk_api_additional_info:** informazioni addizionali nel caso in cui la commessa a cui la candidatura fa riferimento è di tipo [doc_desk_api](./doc_desk_api)
     1. **Tipo:** [doc_desk_api_additional_info](./doc_desk_api_additional_info)
     2. **Validazione:** obbligatorio se (**order_type** === 'doc_desk_api'), non deve comparire altrimenti
 
-12. **note**: note
+12. **note:** note
     1. **Tipo:** String
 
 13. **created_at\*:** data di creazione

@@ -3,7 +3,7 @@
 1. **id:** id _human readable_
     1. **Tipo:** String
 
-2. ***api_tech_representative***:
+2. ***api_tech_representative*:**
     1. Validazione:ci ritorna
     - api_tech_representative.first_name
     - api_tech_representative.last_name
