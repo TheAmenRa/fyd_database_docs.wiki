@@ -5,7 +5,7 @@
 
 2. **company_id\*:** id dell'azienda committente
     1. **Tipo:** Schema.Types.ObjectId,
-    2. **Validazione:** deve esistere una **company** con **_id** uguale a *company_id*
+    2. **Validazione:** deve esistere una **company** con **_id** uguale a **company_id**
 
 3. **disciplines:** lista delle discipline relative alla commessa
     1. **Tipo:** [String]

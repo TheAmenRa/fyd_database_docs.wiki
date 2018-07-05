@@ -20,6 +20,7 @@
 
 8. **origin:** origine - Dove ha visto la poposta?
     1. **Tipo:** String
+    2. **Validazione:** deve corrispondere ad una chiave di [link](./translation_files/doc_desks/origins.js)
 
 9. **home_address:** logistica - Residenta a
     1. **Tipo:** String
