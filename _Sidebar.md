@@ -1,5 +1,6 @@
 ###### Index
 
+0. [Home](https://github.com/TheAmenRa/fyd_database_docs/wiki)
 1. [Ad Sharing](ad_sharing)
     1. [Ad Sharing](ad_sharing)
     2. [Associated Files](ad_sharing_associated_files)
