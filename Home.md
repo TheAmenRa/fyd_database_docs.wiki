@@ -60,7 +60,17 @@
     8. [Mail For Sharing](mail_for_sharing)
     9. [Order Application](order_application)
     10. [Order User](order_user)
-9. Other
+9. Website Dynamic Contents
+    1. [Ad](ad)
+    2. [Exhausted Company](exhausted_company)
+    3. [Exhausted Researcher](exhausted_researcher)
+    4. [Feedback](feedback)
+    5. [Hidden Order Details](hidden_order_details)
+    6. [News](news)
+    7. [Press Review](press_review)
+    8. [Publication](publication)
+    9. [Self Employment Ad](self_employment_ad)
+10. Other
     1. [External Platform](external_platform)
     2. [New Profiles Queue](new_profiles_queue)
     3. [Notification](notification)
