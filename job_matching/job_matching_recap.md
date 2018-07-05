@@ -1,4 +1,4 @@
-### Job Matching Recap
+# Job Matching Recap
 
 1. **accept_request:**
     1. **Tipo:** [activity](./activity)

@@ -1,4 +1,4 @@
-### Mail For Sharing
+# Mail For Sharing
 
 1. **subject_ita:** oggetto della mail (DEM) in italiano
     1. **Tipo:** String

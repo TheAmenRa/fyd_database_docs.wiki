@@ -1,4 +1,4 @@
-### Ical Event
+# Ical Event
 
 1. **start\*:** data/ora di inizio dell'evento
     1. **Tipo:** Date

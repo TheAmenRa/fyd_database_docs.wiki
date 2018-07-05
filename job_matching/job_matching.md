@@ -1,4 +1,4 @@
-### Job Matching
+# Job Matching
 
 1. **id\*:** id _human readable_
     1. **Tipo:** String
@@ -14,7 +14,7 @@
 4. **contact_people_ids:** id dei referenti azienda
     1. **Tipo:** [Schema.Types.ObjectId]
     2. **Validazione:** per ogni elemento deve esistere una **contact_person** con **_id** uguale ad esso
-*
+
 5. **company_interview_info:** informazioni riguardanti l'incontro per intervistare l'azienda
     1. **Tipo:** [ICalEvent](./ical_event)
 

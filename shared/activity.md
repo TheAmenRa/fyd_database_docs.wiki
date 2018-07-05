@@ -1,4 +1,4 @@
-### Activity
+# Activity
 
 1. **who\*:** id dell'utente che deve svolgere l'attività
     1. **Tipo:** Schema.ObjectId

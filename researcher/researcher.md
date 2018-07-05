@@ -93,7 +93,7 @@
 29. **personal_settings:** impostazioni personali
     1. **Tipo:** [personal_settings](./personal_settings)
 
-#### Un ricercatore è attivabile solo se:
+## Un ricercatore è attivabile solo se:
 ```javascript
 how_have_you_found_fyd != null &&
 mobility != null &&

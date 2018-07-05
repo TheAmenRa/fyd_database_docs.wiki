@@ -1,4 +1,4 @@
-### Generic Associated File
+# Generic Associated File
 
 1. **filename\*:** nome del file
     1. **Tipo:** String

@@ -1,4 +1,4 @@
-### Likely Applicant
+# Likely Applicant
 
 1. **is_registered\*:** indica se il possibile candidato è già iscritto alla piattaforma
     1. **Tipo:** Boolean

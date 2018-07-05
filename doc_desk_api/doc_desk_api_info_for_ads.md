@@ -1,4 +1,4 @@
-### Doc Desk Api Info For Ads
+# Doc Desk Api Info For Ads
 
 1. **type:** tipologia
     1. **Tipo:** String
