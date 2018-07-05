@@ -38,7 +38,7 @@
     1. **Tipo:** [ad_sharing_info_for_ads](./ad_sharing_info_for_ads)
 
 12. **company_request:** informazioni inserite dall'azienda in fase di richiesta del servizio
-    1. **Tipo:** [ad_sharing_company_request](./ad_sharing_company_request)
+    1. **Tipo:** [ad_sharing_request](./ad_sharing_request)
 
 13. **company_feedback:** risposte date dall'azienda alle domande del modulo feedback
     1. **Tipo:** [ad_sharing_company_feedback](./ad_sharing_company_feedback)
