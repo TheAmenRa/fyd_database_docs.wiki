@@ -19,3 +19,6 @@
 
 6. **note:** note
     1. **Tipo:** String
+
+7. **created_at\*:** data di creazione
+    1. **Tipo:** Date

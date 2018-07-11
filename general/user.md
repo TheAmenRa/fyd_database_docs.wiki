@@ -26,3 +26,6 @@
 
 8. **personal_settings:** impostazioni personali
     1. **Tipo:** [personal_settings](./personal_settings)
+
+9. **created_at\*:** data di creazione
+    1. **Tipo:** Date
