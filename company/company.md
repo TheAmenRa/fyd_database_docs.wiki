@@ -139,19 +139,22 @@
 37. **note:** note
     1. **Tipo:** String
 
-38. **is_indexed\*:** indica se l'azienda viene indicizzata dal motore di ricerca ed è quindi reperibile dai ricercatori
+38. **is_api_tech_affiliate\*:** indica se l'azienda è affiliata ad API TECH
     1. **Tipo:** Boolean
 
-39. **coins\*:**
+39. **is_indexed\*:** indica se l'azienda viene indicizzata dal motore di ricerca ed è quindi reperibile dai ricercatori
+    1. **Tipo:** Boolean
+
+40. **coins\*:**
     1. **Tipo:** Number
     1. **Validazione:** deve essere un numero intero maggiore o uguale a 0
 
-40. **website_features:** informazioni per la gestione degli utenti
+41. **website_features:** informazioni per la gestione degli utenti
     1. **Tipo:** [website_user_related_features](./website_user_related_features)
 
-41. **associated_files:** file associati
+42. **associated_files:** file associati
     1. **avatar\*:**
         1. **Tipo:** Boolean
 
-42. **personal_settings:** impostazioni personali
+43. **personal_settings:** impostazioni personali
     1. **Tipo:** [personal_settings](./personal_settings)
