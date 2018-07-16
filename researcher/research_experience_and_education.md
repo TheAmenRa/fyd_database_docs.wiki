@@ -18,7 +18,7 @@ Il modello ***Research experience and education*** rappresenta lo schema in cui 
     1. **Tipo:** String
     2. **Validazione:** deve corrispondere ad una chiave di [link](./translation_files/master_disciplines.js)
 
-7. ***masters_degree_year*:** hanno di conseguimento della laurea magistrale
+7. ***masters_degree_year*:** anno di conseguimento della laurea magistrale
     1. **Tipo:** Date
 
 8. ***phd_university*:** nome dell'università in cui il ricercatore ha svolto il PhD
