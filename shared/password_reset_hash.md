@@ -12,6 +12,7 @@
 
 3. **hash\*:** valore di hash
     1. **Tipo:** String
+    2. **Validazione:** deve essere unico
 
 4. **created_at\*:** data di creazione
     1. **Tipo:** Date
