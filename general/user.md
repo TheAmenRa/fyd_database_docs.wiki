@@ -18,7 +18,7 @@
     1. **Tipo:** String
     2. **Validazione:** deve essere un indirizzo email valido
 
-6. **type:** tipologia dell'utente &rarr; 0 = admin, 1 = supervisor, 2 = website (fyd) admin, 3 = others, 6 = administration user
+6. **type:** tipologia dell'utente &rarr; 0 = admin, 1 = supervisor, 2 = website (fyd) admin, 3 = others, 6 = administration user, 99 = boss
     1. **Tipo:** Number
 
 7. **active\*:** indica se l'account è attivo
