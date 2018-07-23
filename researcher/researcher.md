@@ -5,7 +5,7 @@
 
 2. **password\*:** password
     1. **Tipo:** String
-    1. **Validazione:** deve avere più di 4 caratteri e meno di 200, non può contenere lo username, il nome o il cognome
+    2. **Validazione:** deve avere più di 4 caratteri e meno di 200, non può contenere lo username, il nome o il cognome
 
 3. **first_name\*:** nome
     1. **Tipo:** String
@@ -15,7 +15,7 @@
 
 5. **email\*:** email
     1. **Tipo:** String
-    1. **Validazione:**  deve essere un indirizzo e-mail valido
+    2. **Validazione:**  deve essere un indirizzo e-mail valido
 
 6. **telephone_number:** numero di telefono
     1. **Tipo:** String
@@ -72,25 +72,29 @@
 22. **is_indexed\*:** indica se il ricercatore viene indicizzato dal motore di ricerca ed è quindi reperibile dalle aziende
     1. **Tipo:** Boolean
 
-23. **mobility:** informazioni utili che descrivono l'attitudine alla mobilità
+23. **technical_appraisal_count:**
+    1. **Tipo:** Number
+    2. **Validazione:** deve essere un numero intero maggiore o uguale a 0
+
+24. **mobility:** informazioni utili che descrivono l'attitudine alla mobilità
     1. **Tipo:** [mobility](./mobility)
 
-24. **pills:** pillole
+25. **pills:** pillole
     1. **Tipo:** [pills](./pills)
 
-25. **work_experience:** informazioni che riguardanti l'esperinza lavorativa
+26. **work_experience:** informazioni che riguardanti l'esperinza lavorativa
     1. **Tipo:** [work_experience](./work_experience)
 
-26. **research_experience_and_education:** informazioni riguardandi l'esperienza di ricerca e il percorso accademico
+27. **research_experience_and_education:** informazioni riguardandi l'esperienza di ricerca e il percorso accademico
     1. **Tipo:** [research_experience_and_education](./research_experience_and_education)
 
-27. **website_features:** informazioni per la gestione degli utenti
+28. **website_features:** informazioni per la gestione degli utenti
     1. **Tipo:** [website_user_related_features](./website_user_related_features)
 
-28. **associated_files:** file associati
+29. **associated_files:** file associati
     1. **Tipo:** [researcher_associated_files](./researcher_associated_files)
 
-29. **personal_settings:** impostazioni personali
+30. **personal_settings:** impostazioni personali
     1. **Tipo:** [personal_settings](./personal_settings)
 
 ## Un ricercatore è attivabile solo se:

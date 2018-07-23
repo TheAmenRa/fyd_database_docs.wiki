@@ -44,7 +44,7 @@
 
 12. **size\*:** dimensione azienda
     1. **Tipo:** String
-    1. **Validazione:**ogni elemento deve corrispondere ad una chiave di [link](./translation_files/companies/company_sizes.js)
+    1. **Validazione:** deve corrispondere ad una chiave di [link](./translation_files/companies/company_sizes.js)
 
 13. **revenue:** fatturato
     1. **value:**
@@ -95,8 +95,9 @@
     1. **Tipo:** String
     1. **Validazione:** deve corrispondere ad una chiave di [link](./translation_files/companies/rd_departement_compositions.js)
 
-24. **rd_countries:** paesi nei quali l'azienda possiede centri di ricerc
+24. **rd_countries:** paesi nei quali l'azienda possiede centri di ricerca
     1. **Tipo:** [String]
+    2. **Validazione:** ogni elemento deve corrispondere ad una chiave di [link](./translation_files/countries.js)
 
 25. **ongoing_collaborations_with_research_centres_or_universities:** elenco dei centri di ricerca con cui l'azienda ha collaborato
     1. **Tipo:** String
