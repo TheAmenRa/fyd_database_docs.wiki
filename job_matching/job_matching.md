@@ -66,3 +66,6 @@
 
 18. **mail_for_sharing:** informazioni per la DEM
     1. **Tipo:** [mail_for_sharing](./job_matching_sharing)
+
+19. **created_at\*:** data di creazione
+    1. **Tipo:** Date
