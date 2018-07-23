@@ -3,7 +3,7 @@
 Il modello **Pills** rappresenta lo schema in cui vengono salvate le informazioni relative al questionario "Pillole". Ogni risposta è accompagnata da un livello di interesse espresso mediante un numero comrpeso tra 0 e 5.
 
 1. **dimensions:** Colloca la tua posizione lavorativa ideale sulle tre dimensioni seguenti
-    2. **discretion:**
+    1. **discretion:**
         1. **Tipo:** Number
 
     2. **interdependence:**
