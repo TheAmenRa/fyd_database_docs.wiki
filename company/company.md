@@ -12,7 +12,7 @@
     1. **Validazione:** deve avere più di 4 caratteri e meno di 200, non può contenere lo username, il nome o il cognome
 
 4. **legal_address\*:** indirizzo legale
-    1. **Tipo:** String
+    1. **Tipo:** [place](./place)
 
 5. **telephone_number:** numero di telefono
     1. **Tipo:** String
